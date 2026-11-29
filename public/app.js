@@ -9,7 +9,7 @@ import {
 // ---------- Smooth screens: a small store of what each screen last read (Redux-style, for server data) ----------
 // List screens draw at once from memory and refresh quietly behind; anything saved makes the next read go to the
 // internet first, so a saved bill or order is never shown out of date. Offline, the last copy is shown.
-const READ_RPCS = new Set(['sales_total', 'bill_list', 'dish_sales', 'sales_report', 'popular_menu_items', 'sa_list_hotels', 'sa_today', 'sa_usage', 'my_menu_token']);
+const READ_RPCS = new Set(['sales_total', 'bill_list', 'dish_sales', 'sales_report', 'popular_menu_items', 'sa_list_hotels', 'sa_today', 'sa_day', 'sa_usage', 'my_menu_token']);
 const readStore = new Map();
 const FRESH_MS = 1500;          // the same read within 1.5 s (quick tab taps) is answered from memory without asking again
 let readMode = 'network';       // 'cache' while a list screen is drawing
@@ -2824,12 +2824,14 @@ async function runBackup(hotels, chooseFolder) {
 }
 
 let adminTodayOpen = false;
+let adminDay = 0;   // 0 today, 1 yesterday
 async function adminView(token) {
-  const [hotels, usage, subs, today] = await Promise.all([
+  const [hotels, usage, subs, today, yesterday] = await Promise.all([
     q(sb.rpc('sa_list_hotels')),
     q(sb.rpc('sa_usage')).catch(() => null),
     q(sb.from('sa_subscriptions').select('*')).catch(() => []),
-    q(sb.rpc('sa_today')).catch(() => []),
+    q(sb.rpc('sa_day', { p_days_ago: 0 })).catch(() => q(sb.rpc('sa_today')).catch(() => [])),
+    q(sb.rpc('sa_day', { p_days_ago: 1 })).catch(() => []),
   ]);
   const subOf = new Map(subs.map((s) => [s.restaurant_id, s]));
   if (token !== renderToken) return;
@@ -2864,15 +2866,21 @@ async function adminView(token) {
       <button type="button" class="today-btn" id="today-toggle" aria-expanded="${adminTodayOpen}">
         <strong>${today.length}</strong> hotel${today.length === 1 ? '' : 's'} active today · ${today.reduce((n, t) => n + Number(t.orders), 0)} orders ▾</button>
     </section>
-    <section class="card today-panel" id="today-panel" ${adminTodayOpen ? '' : 'hidden'} aria-label="Hotels active today">
-      ${today.length ? html`<div class="table-wrap"><table class="today-table">
+    <section class="card today-panel" id="today-panel" ${adminTodayOpen ? '' : 'hidden'} aria-label="Active hotels by day">
+      <div class="today-days" role="group" aria-label="Day">
+        <button type="button" class="chip ${adminDay === 0 ? 'on' : ''}" data-day="0" aria-pressed="${adminDay === 0}">Today · ${today.length}</button>
+        <button type="button" class="chip ${adminDay === 1 ? 'on' : ''}" data-day="1" aria-pressed="${adminDay === 1}">Yesterday · ${yesterday.length}</button>
+      </div>
+      ${(() => { const list = adminDay === 1 ? yesterday : today; const time = (t) => new Date(t).toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit' });
+        return list.length ? html`<div class="table-wrap"><table class="today-table">
         <thead><tr><th>Hotel</th><th>Orders</th><th>Paid</th><th>Open</th><th>Parcel</th><th>Sales</th><th>Cash</th><th>UPI</th><th>First</th><th>Last</th></tr></thead>
-        <tbody>${today.map((t) => html`<tr>
+        <tbody>${list.map((t) => html`<tr>
           <td><strong>${t.name}</strong></td><td>${t.orders}</td><td>${t.paid}</td><td>${t.open}</td><td>${t.parcel}</td>
           <td><strong>${rs(Number(t.sales)).replace('.00', '')}</strong></td><td>${rs(Number(t.cash)).replace('.00', '')}</td><td>${rs(Number(t.upi)).replace('.00', '')}</td>
-          <td>${new Date(t.first_at).toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit' })}</td>
-          <td>${new Date(t.last_at).toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit' })}</td></tr>`)}</tbody>
-      </table></div>` : html`<p class="muted" style="margin:0">No hotel has taken an order yet today.</p>`}
+          <td>${time(t.first_at)}</td><td>${time(t.last_at)}</td></tr>`)}</tbody>
+        <tfoot><tr><td><strong>Total</strong></td><td>${list.reduce((n, t) => n + Number(t.orders), 0)}</td><td></td><td></td><td></td>
+          <td><strong>${rs(list.reduce((n, t) => n + Number(t.sales), 0)).replace('.00', '')}</strong></td><td></td><td></td><td></td><td></td></tr></tfoot>
+      </table></div>` : html`<p class="muted" style="margin:0">No hotel took an order ${adminDay === 1 ? 'yesterday' : 'yet today'}.</p>`; })()}
     </section>
     ${hotels.length > 3 ? html`<label class="admin-search"><span class="sr-only">Search hotels</span>
       <input type="search" id="hotel-search" placeholder="Search by hotel, phone or owner email" value="${adminSearch}" autocomplete="off"></label>` : ''}
@@ -2941,6 +2949,7 @@ async function adminView(token) {
   root.addEventListener('click', (e) => {
     const t = e.target.closest('button');
     if (!t) return;
+    if (t.dataset.day) { adminDay = Number(t.dataset.day); adminView(renderToken); return; }
     if (t.id === 'today-toggle') {
       adminTodayOpen = !adminTodayOpen;
       root.querySelector('#today-panel').hidden = !adminTodayOpen;
