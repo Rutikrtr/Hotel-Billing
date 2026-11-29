@@ -1,0 +1,321 @@
+11-29 18:00:27.813 E/Netd    (  284): Error adding route ::/0 -> fe80::2 eth0 to table 1014: File exists
+11-29 18:00:27.825 W/BestClock(  500): java.time.DateTimeException: Missing NTP fix
+11-29 18:00:27.841 W/BestClock(  500): java.time.DateTimeException: Missing NTP fix
+11-29 18:00:27.842 W/BestClock(  500): java.time.DateTimeException: Missing NTP fix
+11-29 18:00:27.845 W/BestClock(  500): java.time.DateTimeException: Missing NTP fix
+11-29 18:00:27.853 W/BestClock(  500): java.time.DateTimeException: Missing NTP fix
+11-29 18:00:27.872 W/BestClock(  500): java.time.DateTimeException: Missing NTP fix
+11-29 18:00:27.929 W/BestClock(  500): java.time.DateTimeException: Missing NTP fix
+11-29 18:00:27.939 W/BestClock(  500): java.time.DateTimeException: Missing NTP fix
+11-29 18:00:27.942 W/BestClock(  500): java.time.DateTimeException: Missing NTP fix
+11-29 18:00:27.942 W/BestClock(  500): java.time.DateTimeException: Missing NTP fix
+11-29 18:00:27.943 W/BestClock(  500): java.time.DateTimeException: Missing NTP fix
+11-29 18:00:27.946 W/BestClock(  500): java.time.DateTimeException: Missing NTP fix
+11-29 18:00:27.953 W/BestClock(  500): java.time.DateTimeException: Missing NTP fix
+11-29 18:00:28.036 W/BestClock(  500): java.time.DateTimeException: Missing NTP fix
+11-29 18:00:28.037 W/BestClock(  500): java.time.DateTimeException: Missing NTP fix
+11-29 18:00:28.038 W/BestClock(  500): java.time.DateTimeException: Missing NTP fix
+11-29 18:00:28.042 W/UnsafeUtil(  967): platform method missing - proto runtime falling back to safer methods: java.lang.NoSuchMethodException: sun.misc.Unsafe.copyMemory [class java.lang.Object, long, class java.lang.Object, long, long]
+11-29 18:00:28.557 E/PhoneInterfaceManager( 1038): [PhoneIntfMgr] setPreferredNetworkType: CommandException: com.android.internal.telephony.CommandException: MODE_NOT_SUPPORTED
+11-29 18:00:28.579 W/AppWidgetServiceImpl(  500): Failed to read state: java.io.FileNotFoundException: /data/system/users/0/appwidgets.xml: open failed: ENOENT (No such file or directory)
+11-29 18:00:28.810 W/PackageParsing(  500): Ignoring duplicate uses-permissions/uses-permissions-sdk-m: android.permission.ACCESS_FINE_LOCATION in package: in.techyverve.masterbill at: Binary XML file line #18
+11-29 18:00:29.167 W/PackageParsing(  500): Ignoring duplicate uses-permissions/uses-permissions-sdk-m: android.permission.ACCESS_FINE_LOCATION in package: in.techyverve.masterbill at: Binary XML file line #18
+11-29 18:00:29.233 W/UnsafeUtil(  500): platform method missing - proto runtime falling back to safer methods: java.lang.NoSuchMethodException: sun.misc.Unsafe.copyMemory [class java.lang.Object, long, class java.lang.Object, long, long]
+11-29 18:00:29.425 W/c.b.b.U0(  916): platform method missing - proto runtime falling back to safer methods: java.lang.NoSuchMethodException: sun.misc.Unsafe.copyMemory [class java.lang.Object, long, class java.lang.Object, long, long]
+11-29 18:00:29.541 E/ConnectivityService(  500): Exception adding interface: java.lang.IllegalStateException: android.os.ServiceSpecificException: Machine is not on the network (code 64)
+11-29 18:00:29.547 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:29.573 E/AwarenessRouterSyncMgr( 1894): Exception while syncing fences
+11-29 18:00:29.573 E/AwarenessRouterSyncMgr( 1894): java.util.concurrent.ExecutionException: java.lang.IllegalStateException: Account associated with identity was null
+11-29 18:00:29.573 E/AwarenessRouterSyncMgr( 1894): Caused by: java.lang.IllegalStateException: Account associated with identity was null
+11-29 18:00:29.829 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:29.972 I/MediaProvider( 1585): Invalidating LocalCallingIdentity cache for package in.techyverve.masterbill. Reason: op android:read_external_storage
+11-29 18:00:30.002 I/MediaProvider( 1585): Invalidating LocalCallingIdentity cache for package in.techyverve.masterbill. Reason: op android:read_external_storage
+11-29 18:00:30.007 I/MediaProvider( 1585): Invalidating LocalCallingIdentity cache for package in.techyverve.masterbill. Reason: op android:read_external_storage
+11-29 18:00:30.059 E/ConnectivityService(  500): Exception in networkAddRouteParcel for non-gateway: android.os.ServiceSpecificException: Machine is not on the network (code 64)
+11-29 18:00:30.059 E/ConnectivityService(  500): Exception in networkAddRouteParcel for gateway: android.os.ServiceSpecificException: Machine is not on the network (code 64)
+11-29 18:00:30.283 V/BackupManagerService(  500): [UserID:0] restoreAtInstall pkg=in.techyverve.masterbill token=1 restoreSet=0
+11-29 18:00:30.458 E/BackupHelper(  741): java.io.FileNotFoundException: /data/user_de/0/com.google.android.permissioncontroller/files/delayed_restore_permissions.xml: open failed: ENOENT (No such file or directory)
+11-29 18:00:30.458 E/BackupHelper(  741): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+11-29 18:00:30.489 E/AsyncOperation( 1143): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+11-29 18:00:30.493 E/AsyncOperation( 1143): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+11-29 18:00:30.521 E/Netd    (  284): Error adding route ::/0 -> fe80::2 wlan0 to table 1012: File exists
+11-29 18:00:30.892 I/MediaProvider( 1585): Invalidating LocalCallingIdentity cache for package in.techyverve.masterbill. Reason: package android.intent.action.PACKAGE_ADDED
+11-29 18:00:30.893 I/GsaVoiceInteractionSrv( 1608): O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:in.techyverve.masterbill flg=0x4000010 (has extras) }
+11-29 18:00:30.897 D/AvrcpMediaPlayerList(  697): Name of package changed: in.techyverve.masterbill
+11-29 18:00:31.376 I/ActivityTaskManager(  500): START u0 {flg=0x10000000 cmp=in.techyverve.masterbill/.MainActivity} from uid 2000
+11-29 18:00:31.408 I/ActivityManager(  500): Start proc 2740:in.techyverve.masterbill/u0a167 for pre-top-activity {in.techyverve.masterbill/in.techyverve.masterbill.MainActivity}
+11-29 18:00:32.154 W/SoLoader( 2740): Recording new base apk path: /data/app/~~y04fjJet_6BMk61TPbnCRw==/in.techyverve.masterbill-dQawsstDqDYGkA6zaykhPQ==/base.apk
+11-29 18:00:32.157 I/SoLoader( 2740): Preparing SO source: DirectApkSoSource[root = [/data/app/~~y04fjJet_6BMk61TPbnCRw==/in.techyverve.masterbill-dQawsstDqDYGkA6zaykhPQ==/base.apk!/lib/x86_64]]
+11-29 18:00:32.166 I/SoLoader( 2740): Preparing SO source: ApplicationSoSource[DirectorySoSource[root = /data/app/~~y04fjJet_6BMk61TPbnCRw==/in.techyverve.masterbill-dQawsstDqDYGkA6zaykhPQ==/lib/x86_64 flags = 0]]
+11-29 18:00:32.720 W/Auth    ( 1143): java.io.IOException: Couldn't create ClientAuthInfo
+11-29 18:00:32.891 W/Auth    ( 1143): java.io.IOException: Couldn't create ClientAuthInfo
+11-29 18:00:32.953 I/ChromeSync( 1472): [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:in.techyverve.masterbill flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+11-29 18:00:32.998 E/NearbyDiscovery( 1143): java.util.concurrent.TimeoutException: Timed out waiting for Task
+11-29 18:00:33.338 I/ChromeSync( 1472): [Persistence,AffiliationManager] One of affiliation or grouping data for android://x0plDHd2W1CNkRlzIOaeRmCNfFfEsg59VOTO4iagTnzxNNMg-IMocbY1AmfVZXabTJwisaN1EHsuqwuOoMsotA==@in.techyverve.masterbill/ was not found. Marking affiliation data as stale...
+11-29 18:00:33.400 W/GCM     ( 1143): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:in.techyverve.masterbill flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+11-29 18:00:33.402 W/GCM     ( 1143): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:in.techyverve.masterbill flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+11-29 18:00:33.615 W/Conscrypt( 1472): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:33.877 I/ReactNativeJS( 2740): Running "main"
+11-29 18:00:34.204 W/Conscrypt( 1472): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:34.392 W/unknown:ReactNative( 2740): Attempt to set local data for view with unknown tag: -1
+11-29 18:00:34.392 W/unknown:ReactNative( 2740): Attempt to set local data for view with unknown tag: -1
+11-29 18:00:34.395 W/unknown:ReactNative( 2740): Attempt to set local data for view with unknown tag: -1
+11-29 18:00:34.395 W/unknown:ReactNative( 2740): Attempt to set local data for view with unknown tag: -1
+11-29 18:00:34.587 W/YouTube ( 1940): org.json.JSONException: Value <!doctype of type java.lang.String cannot be converted to JSONObject
+11-29 18:00:34.589 W/YouTube ( 1940): abwi: java.util.concurrent.ExecutionException: aacl: 
+11-29 18:00:34.589 W/YouTube ( 1940): Caused by: java.util.concurrent.ExecutionException: aacl: 
+11-29 18:00:34.680 W/UnsafeUtil(  697): platform method missing - proto runtime falling back to safer methods: java.lang.NoSuchMethodException: sun.misc.Unsafe.copyMemory [class java.lang.Object, long, class java.lang.Object, long, long]
+11-29 18:00:35.072 W/Bugle   ( 3028): Exception in SafeAsyncRunnable
+11-29 18:00:35.072 W/Bugle   ( 3028): java.lang.IllegalStateException: Given application context does not implement GeneratedComponentManager: class com.google.android.ims.CarrierServicesReleaseApp
+11-29 18:00:35.448 E/NearbyDiscovery( 1143): java.util.concurrent.TimeoutException: Timed out waiting for Task
+11-29 18:00:35.565 W/FileUtils(  500): android.system.ErrnoException: chmod failed: ENOENT (No such file or directory)
+11-29 18:00:36.833 E/BugleRcsEngine( 3193): [57] xdj.a: File not found.: java.io.FileNotFoundException: /data/user/0/com.google.android.apps.messaging/files/httpft_pending: open failed: ENOENT (No such file or directory)
+11-29 18:00:36.833 E/BugleRcsEngine( 3193): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+11-29 18:00:36.962 W/ModernMediaScanner( 1585): Failed to visit /system/media: java.nio.file.NoSuchFileException: /system/media
+11-29 18:00:36.996 W/ModernMediaScanner( 1585): Failed to visit /oem/media: java.nio.file.NoSuchFileException: /oem/media
+11-29 18:00:37.046 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@ef4590d
+11-29 18:00:37.046 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@685aa10
+11-29 18:00:37.046 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@71c770e
+11-29 18:00:37.047 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@103573c
+11-29 18:00:37.047 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@cacf61a
+11-29 18:00:37.047 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@34cab28
+11-29 18:00:37.047 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@c9459e6
+11-29 18:00:37.047 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@a5551d4
+11-29 18:00:37.047 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@43c2e72
+11-29 18:00:37.047 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@c9fb740
+11-29 18:00:37.159 W/anjr    ( 1143): java.util.concurrent.TimeoutException: Timed out waiting for Task
+11-29 18:00:37.197 E/PhenotypeFlagCommitter( 2103): java.util.concurrent.TimeoutException: Timed out waiting for Task
+11-29 18:00:37.221 W/GrowthKit( 2103): java.lang.NullPointerException: Unable to get GrowthKit Component from host app: com.google.android.calendar
+11-29 18:00:37.229 W/Notifications( 2103): java.lang.IllegalStateException: Unable to get ChimeComponent from host app. Did you mean for your application to extend GeneratedComponentManager or HasComponent or to use jcga.libraries.notifications.injection.Chime#set(ChimeComponent)?
+11-29 18:00:37.264 W/BroadcastQueue(  500): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:in.techyverve.masterbill flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+11-29 18:00:37.264 W/BroadcastQueue(  500): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:in.techyverve.masterbill flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+11-29 18:00:37.264 W/BroadcastQueue(  500): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:in.techyverve.masterbill flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+11-29 18:00:37.264 W/BroadcastQueue(  500): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:in.techyverve.masterbill flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+11-29 18:00:37.264 W/BroadcastQueue(  500): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:in.techyverve.masterbill flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+11-29 18:00:37.264 W/BroadcastQueue(  500): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:in.techyverve.masterbill flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+11-29 18:00:37.437 D/StrictMode( 1931): 	at android.os.Parcel.readExceptionCode(Parcel.java:2318)
+11-29 18:00:37.437 D/StrictMode( 1931): 	at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:139)
+11-29 18:00:37.466 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@ef4590d
+11-29 18:00:37.467 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@685aa10
+11-29 18:00:37.467 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@71c770e
+11-29 18:00:37.467 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@103573c
+11-29 18:00:37.467 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@cacf61a
+11-29 18:00:37.467 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@34cab28
+11-29 18:00:37.467 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@c9459e6
+11-29 18:00:37.467 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@a5551d4
+11-29 18:00:37.467 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@43c2e72
+11-29 18:00:37.467 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@c9fb740
+11-29 18:00:37.642 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@ef4590d
+11-29 18:00:37.644 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@685aa10
+11-29 18:00:37.644 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@71c770e
+11-29 18:00:37.645 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@103573c
+11-29 18:00:37.645 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@cacf61a
+11-29 18:00:37.645 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@34cab28
+11-29 18:00:37.645 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@c9459e6
+11-29 18:00:37.645 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@a5551d4
+11-29 18:00:37.645 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@43c2e72
+11-29 18:00:37.645 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@c9fb740
+11-29 18:00:37.659 E/constellation( 1472): java.io.IOException: AUTHENTICATION_FAILED
+11-29 18:00:37.702 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@ef4590d
+11-29 18:00:37.702 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@685aa10
+11-29 18:00:37.702 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@71c770e
+11-29 18:00:37.702 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@103573c
+11-29 18:00:37.702 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@cacf61a
+11-29 18:00:37.702 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@34cab28
+11-29 18:00:37.702 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@c9459e6
+11-29 18:00:37.703 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@a5551d4
+11-29 18:00:37.703 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@43c2e72
+11-29 18:00:37.703 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@c9fb740
+11-29 18:00:37.992 W/MDM     ( 1472): java.lang.reflect.InvocationTargetException
+11-29 18:00:37.992 W/MDM     ( 1472): Caused by: java.lang.SecurityException: Neither user 10122 nor current process has android.permission.MANAGE_DEVICE_ADMINS.
+11-29 18:00:37.992 W/MDM     ( 1472): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2373)
+11-29 18:00:37.992 W/MDM     ( 1472): 	at android.os.Parcel.createException(Parcel.java:2357)
+11-29 18:00:37.992 W/MDM     ( 1472): 	at android.os.Parcel.readException(Parcel.java:2340)
+11-29 18:00:37.992 W/MDM     ( 1472): 	at android.os.Parcel.readException(Parcel.java:2282)
+11-29 18:00:37.992 W/MDM     ( 1472): Caused by: android.os.RemoteException: Remote stack trace:
+11-29 18:00:38.028 E/GelStubAppWatcher( 1931): Error: unable to setComponentEnabledSetting.
+11-29 18:00:38.281 D/ProfileInstaller( 2740): Installing profile for in.techyverve.masterbill
+11-29 18:00:38.596 W/Conscrypt( 1143): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:38.759 W/Conscrypt( 1143): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:38.916 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:39.412 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:39.413 E/AsyncOperation( 1143): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+11-29 18:00:39.506 E/bqkh    ( 1143): RuntimeException while executing runnable bqkt{jax@ec3fb4e} with executor MoreExecutors.directExecutor()
+11-29 18:00:39.506 E/bqkh    ( 1143): java.lang.NullPointerException: Attempt to get length of null array
+11-29 18:00:39.737 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:39.985 W/Conscrypt( 1472): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:40.039 W/Conscrypt( 1472): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:40.055 W/GCM-GMS ( 1472): Failed to get direct boot token: java.io.IOException: AUTHENTICATION_FAILED
+11-29 18:00:40.268 W/GCM-GMS ( 1472): Failed to get registration: java.io.IOException: AUTHENTICATION_FAILED
+11-29 18:00:40.287 D/ArtManagerInternalImpl(  500): /data/misc/iorapd/in.techyverve.masterbill/29/in.techyverve.masterbill.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+11-29 18:00:40.287 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:40.288 I/ActivityTaskManager(  500): Displayed in.techyverve.masterbill/.MainActivity: +3s283ms
+11-29 18:00:40.322 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@ef4590d
+11-29 18:00:40.322 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@685aa10
+11-29 18:00:40.322 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@71c770e
+11-29 18:00:40.322 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@103573c
+11-29 18:00:40.322 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@cacf61a
+11-29 18:00:40.322 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@34cab28
+11-29 18:00:40.322 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@c9459e6
+11-29 18:00:40.322 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@a5551d4
+11-29 18:00:40.322 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@43c2e72
+11-29 18:00:40.322 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@c9fb740
+11-29 18:00:40.447 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:40.461 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:40.479 D/ModelWriter(  916): java.lang.Exception
+11-29 18:00:40.480 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:40.498 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:40.542 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:40.549 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:40.619 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:40.637 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:40.643 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:40.647 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:40.648 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:40.648 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:40.995 W/resolv  (  284): GetAddrInfoHandler::run: Error writing DNS result to client uid 10142 pid 1894: Broken pipe
+11-29 18:00:41.053 I/iorapd  (  427): Perfetto TraceBuffer saved to file: /data/misc/iorapd/in.techyverve.masterbill/29/in.techyverve.masterbill.MainActivity/raw_traces/1795975240727166151.perfetto_trace.pb
+11-29 18:00:41.430 W/CorpusConfigHelper( 1931): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+11-29 18:00:41.430 W/CorpusConfigHelper( 1931): 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+11-29 18:00:41.526 W/ModernMediaScanner( 1585): android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+11-29 18:00:41.682 W/Conscrypt( 1143): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:41.784 W/Conscrypt( 1143): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:41.878 W/Conscrypt( 1143): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:42.098 W/Conscrypt( 1143): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:42.204 W/Conscrypt( 1472): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:42.264 W/Conscrypt( 1472): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:42.311 W/Conscrypt( 1143): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:42.358 W/Conscrypt( 1143): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:43.220 E/AwarenessRouterSyncMgr( 4060): Exception while syncing fences
+11-29 18:00:43.220 E/AwarenessRouterSyncMgr( 4060): java.util.concurrent.ExecutionException: java.lang.IllegalStateException: Account associated with identity was null
+11-29 18:00:43.220 E/AwarenessRouterSyncMgr( 4060): Caused by: java.lang.IllegalStateException: Account associated with identity was null
+11-29 18:00:43.322 W/GrowthKit( 2103): java.lang.NullPointerException: Unable to get GrowthKit Component from host app: com.google.android.calendar
+11-29 18:00:43.322 W/Notifications( 2103): java.lang.IllegalStateException: Unable to get ChimeComponent from host app. Did you mean for your application to extend GeneratedComponentManager or HasComponent or to use jcga.libraries.notifications.injection.Chime#set(ChimeComponent)?
+11-29 18:00:44.097 W/Auth    ( 1143): java.io.IOException: Couldn't create ClientAuthInfo
+11-29 18:00:44.152 W/Auth    ( 1143): java.io.IOException: Couldn't create ClientAuthInfo
+11-29 18:00:44.216 E/BugleRcsEngine( 3193): [137] xdj.a: File not found.: java.io.FileNotFoundException: /data/user/0/com.google.android.apps.messaging/files/httpft_pending: open failed: ENOENT (No such file or directory)
+11-29 18:00:44.216 E/BugleRcsEngine( 3193): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+11-29 18:00:44.221 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@ef4590d
+11-29 18:00:44.221 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@685aa10
+11-29 18:00:44.221 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@71c770e
+11-29 18:00:44.221 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@103573c
+11-29 18:00:44.221 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@cacf61a
+11-29 18:00:44.221 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@34cab28
+11-29 18:00:44.221 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@c9459e6
+11-29 18:00:44.221 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@a5551d4
+11-29 18:00:44.221 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@43c2e72
+11-29 18:00:44.221 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@c9fb740
+11-29 18:00:44.401 E/GelStubAppWatcher( 1931): Error: unable to setComponentEnabledSetting.
+11-29 18:00:44.761 W/ModernMediaScanner( 1585): android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+11-29 18:00:44.940 W/Conscrypt( 1472): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:45.076 E/BugleRcsEngine( 3193): [103] xdj.a: File not found.: java.io.FileNotFoundException: /data/user/0/com.google.android.apps.messaging/files/httpft_pending: open failed: ENOENT (No such file or directory)
+11-29 18:00:45.076 E/BugleRcsEngine( 3193): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+11-29 18:00:45.155 W/Conscrypt( 1472): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:45.160 W/GH.CarClientManager( 4485): java.lang.RuntimeException: Current stack
+11-29 18:00:45.631 W/MDM     ( 1472): java.lang.reflect.InvocationTargetException
+11-29 18:00:45.631 W/MDM     ( 1472): Caused by: java.lang.SecurityException: Neither user 10122 nor current process has android.permission.MANAGE_DEVICE_ADMINS.
+11-29 18:00:45.631 W/MDM     ( 1472): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2373)
+11-29 18:00:45.631 W/MDM     ( 1472): 	at android.os.Parcel.createException(Parcel.java:2357)
+11-29 18:00:45.631 W/MDM     ( 1472): 	at android.os.Parcel.readException(Parcel.java:2340)
+11-29 18:00:45.631 W/MDM     ( 1472): 	at android.os.Parcel.readException(Parcel.java:2282)
+11-29 18:00:45.631 W/MDM     ( 1472): Caused by: android.os.RemoteException: Remote stack trace:
+11-29 18:00:46.809 W/YouTubeMusic( 4060): rff: java.util.concurrent.ExecutionException: qjl: Precondition check failed.
+11-29 18:00:46.809 W/YouTubeMusic( 4060): Caused by: java.util.concurrent.ExecutionException: qjl: Precondition check failed.
+11-29 18:00:47.037 W/Conscrypt( 1472): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:47.082 W/Conscrypt( 1472): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:47.185 W/ModernMediaScanner( 1585): android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+11-29 18:00:48.242 W/YouTubeMusic( 4060): rff: java.util.concurrent.ExecutionException: qjl: Precondition check failed.
+11-29 18:00:48.242 W/YouTubeMusic( 4060): Caused by: java.util.concurrent.ExecutionException: qjl: Precondition check failed.
+11-29 18:00:48.306 W/CorpusConfigHelper( 1931): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+11-29 18:00:48.306 W/CorpusConfigHelper( 1931): 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+11-29 18:00:48.340 W/ModernMediaScanner( 1585): Failed to visit /data/data/com.android.providers.downloads/cache/hotword.data: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/hotword.data
+11-29 18:00:48.616 W/ConnectionTracker( 4060): Exception thrown while unbinding
+11-29 18:00:48.616 W/ConnectionTracker( 4060): java.lang.IllegalArgumentException: Service not registered: lbw@23c37a9
+11-29 18:00:49.318 D/StrictMode( 1931): 	at android.os.Parcel.readExceptionCode(Parcel.java:2318)
+11-29 18:00:49.318 D/StrictMode( 1931): 	at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:139)
+11-29 18:00:49.329 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:49.330 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:49.356 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:49.357 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:49.401 E/AsyncOperation( 1143): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token: , resolution=null}]
+11-29 18:00:49.572 W/MediaProvider( 1585): java.io.IOException: Failed to update quota type for /storage/emulated/0/Android
+11-29 18:00:49.572 W/MediaProvider( 1585): java.io.IOException: Failed to update quota type for /storage/emulated/0/Android/media
+11-29 18:00:49.694 W/ModernMediaScanner( 1585): Failed to visit /system/media: java.nio.file.NoSuchFileException: /system/media
+11-29 18:00:49.695 W/ModernMediaScanner( 1585): Failed to visit /oem/media: java.nio.file.NoSuchFileException: /oem/media
+11-29 18:00:49.948 W/MDM     ( 1472): java.lang.reflect.InvocationTargetException
+11-29 18:00:49.948 W/MDM     ( 1472): Caused by: java.lang.SecurityException: Neither user 10122 nor current process has android.permission.MANAGE_DEVICE_ADMINS.
+11-29 18:00:49.948 W/MDM     ( 1472): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:2373)
+11-29 18:00:49.948 W/MDM     ( 1472): 	at android.os.Parcel.createException(Parcel.java:2357)
+11-29 18:00:49.948 W/MDM     ( 1472): 	at android.os.Parcel.readException(Parcel.java:2340)
+11-29 18:00:49.948 W/MDM     ( 1472): 	at android.os.Parcel.readException(Parcel.java:2282)
+11-29 18:00:49.948 W/MDM     ( 1472): Caused by: android.os.RemoteException: Remote stack trace:
+11-29 18:00:50.284 W/YouTube ( 4703): abwi: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
+11-29 18:00:50.284 W/YouTube ( 4703): Caused by: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
+11-29 18:00:50.663 W/Conscrypt( 1143): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:50.829 W/Conscrypt( 1143): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:50.936 W/YouTubeMusic( 4060): rff: java.util.concurrent.ExecutionException: qjl: Precondition check failed.
+11-29 18:00:50.936 W/YouTubeMusic( 4060): Caused by: java.util.concurrent.ExecutionException: qjl: Precondition check failed.
+11-29 18:00:51.090 W/CorpusConfigHelper( 1931): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+11-29 18:00:51.090 W/CorpusConfigHelper( 1931): 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+11-29 18:00:51.578 W/CorpusConfigHelper( 1931): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+11-29 18:00:51.578 W/CorpusConfigHelper( 1931): 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+11-29 18:00:51.805 W/GrowthKit( 5133): java.lang.NullPointerException: Unable to get GrowthKit Component from host app: com.google.android.calendar
+11-29 18:00:51.806 W/Notifications( 5133): java.lang.IllegalStateException: Unable to get ChimeComponent from host app. Did you mean for your application to extend GeneratedComponentManager or HasComponent or to use jcga.libraries.notifications.injection.Chime#set(ChimeComponent)?
+11-29 18:00:52.129 W/YouTube ( 4703): abwi: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
+11-29 18:00:52.129 W/YouTube ( 4703): Caused by: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
+11-29 18:00:52.173 W/ModernMediaScanner( 1585): Failed to visit /data/data/com.android.providers.downloads/cache/params_expdate_c45e5b7.dat: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/params_expdate_c45e5b7.dat
+11-29 18:00:52.761 W/ConnectionTracker( 4703): Exception thrown while unbinding
+11-29 18:00:52.761 W/ConnectionTracker( 4703): java.lang.IllegalArgumentException: Service not registered: tel@bff7aa1
+11-29 18:00:52.849 W/CorpusConfigHelper( 1931): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+11-29 18:00:52.849 W/CorpusConfigHelper( 1931): 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+11-29 18:00:52.893 W/GrowthKit( 5133): java.lang.NullPointerException: Unable to get GrowthKit Component from host app: com.google.android.calendar
+11-29 18:00:52.894 W/Notifications( 5133): java.lang.IllegalStateException: Unable to get ChimeComponent from host app. Did you mean for your application to extend GeneratedComponentManager or HasComponent or to use jcga.libraries.notifications.injection.Chime#set(ChimeComponent)?
+11-29 18:00:53.326 W/CorpusConfigHelper( 1931): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+11-29 18:00:53.326 W/CorpusConfigHelper( 1931): 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+11-29 18:00:53.683 W/Conscrypt( 1143): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:53.704 W/ConnectionTracker( 4824): Exception thrown while unbinding
+11-29 18:00:53.704 W/ConnectionTracker( 4824): java.lang.IllegalArgumentException: Service not registered: lm@6bd4d36
+11-29 18:00:54.363 W/Conscrypt( 1143): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:54.663 D/ModelWriter(  916): java.lang.Exception
+11-29 18:00:54.962 W/CorpusConfigHelper( 1931): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+11-29 18:00:54.962 W/CorpusConfigHelper( 1931): 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+11-29 18:00:54.982 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@ef4590d
+11-29 18:00:54.982 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@685aa10
+11-29 18:00:54.983 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@71c770e
+11-29 18:00:54.983 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@103573c
+11-29 18:00:54.983 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@cacf61a
+11-29 18:00:54.983 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@34cab28
+11-29 18:00:54.983 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@c9459e6
+11-29 18:00:54.983 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@a5551d4
+11-29 18:00:54.983 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@43c2e72
+11-29 18:00:54.983 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@c9fb740
+11-29 18:00:55.105 W/CorpusConfigHelper( 1931): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+11-29 18:00:55.105 W/CorpusConfigHelper( 1931): 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+11-29 18:00:55.186 W/Conscrypt( 1143): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:55.364 W/ModernMediaScanner( 1585): Failed to visit /system/media: java.nio.file.NoSuchFileException: /system/media
+11-29 18:00:55.368 W/ModernMediaScanner( 1585): Failed to visit /oem/media: java.nio.file.NoSuchFileException: /oem/media
+11-29 18:00:55.692 W/Conscrypt( 1143): Could not set socket write timeout: java.net.SocketException: Socket closed
+11-29 18:00:56.151 W/CorpusConfigHelper( 1931): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+11-29 18:00:56.151 W/CorpusConfigHelper( 1931): 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+11-29 18:00:56.191 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@ef4590d
+11-29 18:00:56.191 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@685aa10
+11-29 18:00:56.191 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@71c770e
+11-29 18:00:56.191 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@103573c
+11-29 18:00:56.191 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@cacf61a
+11-29 18:00:56.191 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@34cab28
+11-29 18:00:56.191 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@c9459e6
+11-29 18:00:56.191 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@a5551d4
+11-29 18:00:56.192 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@43c2e72
+11-29 18:00:56.192 W/RcsClientLib( 3193): java.lang.IllegalArgumentException: Service not registered: aeed@c9fb740
+11-29 18:00:56.222 W/YouTube ( 4703): abwi: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
+11-29 18:00:56.222 W/YouTube ( 4703): Caused by: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
+11-29 18:00:56.301 W/CorpusConfigHelper( 1931): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+11-29 18:00:56.301 W/CorpusConfigHelper( 1931): 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+11-29 18:00:56.833 W/YouTubeMusic( 4060): rff: java.util.concurrent.ExecutionException: qjl: Precondition check failed.
+11-29 18:00:56.833 W/YouTubeMusic( 4060): Caused by: java.util.concurrent.ExecutionException: qjl: Precondition check failed.
+11-29 18:01:01.548 W/YouTube ( 4703): abwi: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
+11-29 18:01:01.548 W/YouTube ( 4703): Caused by: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
+11-29 18:01:13.904 W/YouTube ( 4703): abwi: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
+11-29 18:01:13.904 W/YouTube ( 4703): Caused by: java.util.concurrent.ExecutionException: aacl: Precondition check failed.
+11-29 18:01:15.586 W/ActivityManager(  500): android.os.DeadObjectException
+11-29 18:01:15.589 W/GH.DelegateICarSupplier( 4526): java.lang.IllegalArgumentException: Service not registered: bdx@7197075
