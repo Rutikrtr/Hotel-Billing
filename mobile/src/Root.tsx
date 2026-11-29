@@ -116,6 +116,37 @@ function useLive(enabled: boolean) {
   }, [enabled]);
 }
 
+/**
+ * One device per login: when the same login signs in on another device, this one is told straight away
+ * (a Realtime message, no polling) and goes back to the sign-in screen. The server decides: a device only
+ * signs out after the database confirms its own login was ended, so a stray message can't sign anyone out.
+ */
+function useOneDevice(enabled: boolean) {
+  useEffect(() => {
+    if (!enabled) return;
+    let gone = false;
+    const check = async () => {
+      if (gone) return;
+      const { data, error } = await sb.rpc('session_alive');
+      if (!error && data === false && !gone) { gone = true; await sb.auth.signOut({ scope: 'local' }); }
+    };
+    let channel: ReturnType<typeof sb.channel> | null = null;
+    sb.auth.getSession().then(({ data }) => {
+      const uid = data.session?.user.id;
+      if (!uid || gone) return;
+      channel = sb.channel(`login-${uid}`, { config: { broadcast: { self: false } } })
+        .on('broadcast', { event: 'login' }, () => { check(); })
+        .subscribe((status) => {
+          // Tell this login's other devices that a device (this one) is signed in; each of them asks the server.
+          if (status === 'SUBSCRIBED') channel?.send({ type: 'broadcast', event: 'login', payload: {} }).catch(() => {});
+        });
+    });
+    const sub = AppState.addEventListener('change', (st) => { if (st === 'active') check(); });
+    check();
+    return () => { gone = true; sub.remove(); if (channel) sb.removeChannel(channel); };
+  }, [enabled]);
+}
+
 const navRef = createNavigationContainerRef<Stack & { Main: { screen?: string } | undefined }>();
 
 /**
@@ -162,6 +193,7 @@ export default function Root() {
   const loadError = useAppSelector((s) => s.data.error);
   const hotel = status === 'signedIn' && account?.staff && account.active;
   useLive(Boolean(hotel));
+  useOneDevice(Boolean(hotel));
   useDesktopBack(Platform.OS === 'web' && Boolean(hotel));
   useEffect(() => {
     if (hotel) {
